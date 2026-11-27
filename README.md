@@ -32,7 +32,7 @@ yangmuli3d,a stylized 3D dragon girl, full-body three-quarter view, standing on 
 
 ## 角色设定
 
-- [角色设定](docs/角色设定.md")
+- [角色设定](docs/角色设定.md)
 
 ## 许可
 
